@@ -57,7 +57,7 @@ export default function ForgotPasswordPage() {
               Reset Your <span className="gradient-text">Password</span>
             </CardTitle>
             <CardDescription className="text-muted-foreground text-sm">
-              Enter the email address associated with your account, and we'll send you a link to reset your password.
+              Enter the email address associated with your account, and we&apos;ll send you a link to reset your password.
             </CardDescription>
           </CardHeader>
 

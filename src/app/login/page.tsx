@@ -200,7 +200,7 @@ export default function LoginPage() {
 
           <CardFooter className="justify-center border-t border-border/50 pt-4">
             <p className="text-sm text-muted-foreground">
-              Don't have an account?{" "}
+              Don&apos;t have an account?{" "}
               <Link href="/signup" className="text-primary font-semibold hover:underline">
                 Create one now
               </Link>
